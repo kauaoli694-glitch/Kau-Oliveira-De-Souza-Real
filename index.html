@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lonely Day - System of a Down</title>
+  <style>
+    body {
+      background-color: #111;
+      color: #eee;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #f44336;
+    }
+
+    iframe {
+      margin: 20px 0;
+      width: 80%;
+      max-width: 560px;
+      height: 315px;
+      border: none;
+    }
+
+    .letra {
+      background-color: #222;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      border-radius: 10px;
+      line-height: 1.6;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #f44336;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    #curiosidade {
+      margin-top: 20px;
+      font-style: italic;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎵 Lonely Day</h1>
+  <h2>System of a Down</h2>
+
+  <!-- Player do YouTube -->
+  <iframe src="https://www.youtube.com/embed/DnGdoEa1tPg" allowfullscreen></iframe>
+
+  <!-- Trecho da letra -->
+  <div class="letra">
+    <p>Such a lonely day<br>
+    And it's mine<br>
+    The most loneliest day of my life...</p>
+  </div>
+
+  <!-- Curiosidade com JavaScript -->
+  <button onclick="mostrarCuriosidade()">Mostrar curiosidade</button>
+  <p id="curiosidade">🎸 A música foi escrita por Daron Malakian e é uma das poucas baladas da banda, aparecendo no álbum *Hypnotize* (2005).</p>
+
+  <script>
+    function mostrarCuriosidade() {
+      document.getElementById("curiosidade").style.display = "block";
+    }
+  </script>
+</body>
+</html>
